@@ -44,6 +44,8 @@ Inicialmente foi utilizado um arduino mega 2560 para realizar o processamento e 
 
 Segue abaixo o esquemático representando o circuito implementado:
 ![](http://i.imgur.com/yawfk78.png)
+![](http://i.imgur.com/isOR4jj.jpg)
+![](http://i.imgur.com/eN0YeEw.jpg)
 http://schematics.com/project/trabalho-final-24477/
 
 ## Logico

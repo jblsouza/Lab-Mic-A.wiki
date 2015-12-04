@@ -52,6 +52,11 @@ O limite de tensão fornecido para a ventoinha foi determinado em 5V, o qual é 
 Em relação ao controle do motor, foi utilizado o Rotary Angle Sensor, quanto maior o ângulo obtido pelo sensor, mais rapidamente o motor irá girar, para isso foi necessário utilizar uma variável mapeada de um valor de angulação para um valor de RPM, o comportamento do motor se baseia em completar 1/2 revolução e depois alterar para o sentido o oposto e repetir o processo.
 O limite de RPM fornecido ao motor foi limitado a 6RPM, isto implica que o motor executa 1/2 volta em 5 segundos no máximo e 30 segundos no mínimo.
 O LCD RGB Backlight imprime em sua tela a seguinte mensagem - "Temperature: x" sendo x o valor da temperatura em graus celsius.
+### Arquivos
+* ProjetoFinalComRotary.ino:Projeto para arduino contendo o código principal para a execução do programa
+* rgb_lcd.cpp / rgb_lcd.h: contém as funções e valores relacionados ao dispositivo LCD RGB Backlight
+* rotary_angle_sensor.cpp / rotary_angle_sensor.h: contém as funções e valores relacionados ao dispositivo Grove - Rotary Angle Sensor.
+
 Para a execução do programa basta copiar os arquivos da pasta "projetoFinalComRotary" e abrir o projeto "projetoFinalComRotary.ino".
 
 # Conclusão

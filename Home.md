@@ -61,3 +61,6 @@ Para a execução do programa basta copiar os arquivos da pasta "projetoFinalCom
 
 # Conclusão
 É possível realizar um controle preciso de atuadores como o motor de passos e a ventoinha, através do processamento pelo arduino dos dados obtidos pelos sensores de temperatura e rotação, sendo que parte do processo pode ser manipulado mecanicamente com o controle sendo realizado pelo programa.
+
+Segue abaixo o link para download do video mostrando o projeto em funcionamento
+https://www.dropbox.com/s/t3sp2hnsswgg2fw/video_ProjetoFinal.mp4?dl=0
